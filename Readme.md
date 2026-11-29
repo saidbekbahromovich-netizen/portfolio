@@ -1,0 +1,2 @@
+# Bu mening portfolio loyiham
+
